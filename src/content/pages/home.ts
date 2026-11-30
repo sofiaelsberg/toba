@@ -24,7 +24,7 @@ export const home = {
     eyebrow: "Uafhængig investeringsrådgivning",
     title: "Vi tager os af dine investeringer, så du kan tage dig af *livet*",
     lead: "Investeringsrådgivning som den bør være – ingen uigennemsigtige gebyrer, kun ærlig og ansvarlig rådgivning.",
-    actions: [bookMeeting, { label: "Hvem spiser din lagkage?", href: routes.guide, variant: "secondary" }],
+    actions: [bookMeeting],
     trustline,
   } satisfies HeroContent,
   heroMedia: ambient.office,
