@@ -1,3 +1,4 @@
+import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
@@ -53,6 +54,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </MotionProvider>
         {/* Vercel Speed Insights: måler indlæsningstider uden cookies. Sender kun data i produktion. */}
         <SpeedInsights />
+        {/* Vercel Web Analytics: sporer sidevisninger og brugerinteraktioner. Sender kun data i produktion. */}
+        <VercelAnalytics />
       </body>
     </html>
   );
