@@ -52,13 +52,6 @@ Kopiér `.env.example` til `.env.local`. Formularerne er ActiveCampaign-formular
 | Fejlsider | `src/app/not-found.tsx` (404), `src/app/error.tsx` (uventet fejl) |
 | Hastighed | Vercel Speed Insights i `src/app/layout.tsx` |
 
-### Åbne punkter
-
-- [ ] Aktivér automationen "Hvem spiser din lagkage? (Leadgen)" i ActiveCampaign og tjek, at den starter på listen "Lagkage (leadgen)" (id 6).
-- [ ] Lav en automation, der giver besked til en rådgiver, når en kontakt får tagget "Website Formular" eller "omkostningsoverblik".
-- [ ] Compliance: TODO-kommentarerne i `src/content/` (afkastsammenligning, bæredygtighedspolitik, forvalternavne på kortet, "9 lande").
-- [ ] Test formularerne på produktion (kontakt, guide, omkostningsoverblik).
-
 ## Status
 
 - ✅ Alle sider, komponenter og indhold er færdige: forside, Sådan investerer vi, Uafhængig rådgivning, Om TOBA, Team, Kontakt, `/lagkage`, `/omkostningsoverblik`, politikker, Finanstilsynet, klage, cookies, 404 og fejlside.
