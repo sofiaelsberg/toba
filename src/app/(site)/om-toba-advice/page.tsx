@@ -47,7 +47,7 @@ export default async function AboutPage() {
         </div>
       </Section>
 
-      <Section>
+      <Section id="navnet">
         <Split align="start">
           <div className="flex flex-col gap-6">
             <div className="flex flex-col gap-4 md:gap-5">
