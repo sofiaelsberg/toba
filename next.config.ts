@@ -19,6 +19,8 @@ const legacyRedirects: { source: string; destination: string }[] = [
   // Gamle blogadresser fra Webflow → de nye nyheder.
   { source: "/blog", destination: "/nyheder" },
   { source: "/blog/:path*", destination: "/nyheder" },
+  // Lagkage-mail 1 i ActiveCampaign blev sendt med et punktum efter ".pdf" (nov.–dec. 2026).
+  { source: "/dokumenter/hvem-spiser-din-lagkage.pdf.", destination: "/dokumenter/hvem-spiser-din-lagkage.pdf" },
   // Gamle omstillinger fra Webflow (engelske og ældre danske adresser).
   { source: "/om-os", destination: "/om-toba-advice" },
   { source: "/about", destination: "/om-toba-advice" },
