@@ -19,6 +19,11 @@ const legacyRedirects: { source: string; destination: string }[] = [
   // Gamle blogadresser fra Webflow → de nye nyheder.
   { source: "/blog", destination: "/nyheder" },
   { source: "/blog/:path*", destination: "/nyheder" },
+  // Gamle omstillinger fra Webflow (engelske og ældre danske adresser).
+  { source: "/om-os", destination: "/om-toba-advice" },
+  { source: "/about", destination: "/om-toba-advice" },
+  { source: "/contact", destination: "/kontakt" },
+  { source: "/investors", destination: "/team" },
   { source: "/search", destination: "/" },
   { source: "/401", destination: "/" },
   { source: "/404", destination: "/" },
