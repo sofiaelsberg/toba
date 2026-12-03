@@ -59,7 +59,7 @@ Kopiér `.env.example` til `.env.local`. Formularerne er ActiveCampaign-formular
 - [ ] Lav en automation, der giver besked til en rådgiver, når en kontakt får tagget "Website Formular" eller "omkostningsoverblik".
 - [x] Beslut, hvad der skal ske med de gamle sider: `/toba-investments`, `/toba-investment-bonds`, `/toba-investment-equities` og `/dokument/*` findes ikke længere og giver 404; `/blog/*` omstilles til `/nyheder` (3. dec. 2026).
 - [x] Peg domænet (www.tobaadvice.com og tobaadvice.com) på Vercel (3. dec. 2026, Vercel-teamet TOBA Advice, DNS hos IONOS).
-- [ ] Send sitemap til Google Search Console.
+- [x] Send sitemap til Google Search Console (3. dec. 2026, domæne-property tobaadvice.com).
 - [ ] Compliance: TODO-kommentarerne i `src/content/` (afkastsammenligning, bæredygtighedspolitik, forvalternavne på kortet, "9 lande").
 - [ ] Test formularerne på produktion (kontakt, guide, omkostningsoverblik).
 
